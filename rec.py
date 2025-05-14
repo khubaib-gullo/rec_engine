@@ -1,5 +1,8 @@
 # Flask (Python) Backend - app.py
 
+import utils.http_session
+import utils.transport
+import utils.session
 from flask import Flask, jsonify, request
 from firebase_admin import credentials, firestore, initialize_app
 import firebase_admin
